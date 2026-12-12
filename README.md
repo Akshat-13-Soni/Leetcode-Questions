@@ -273,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/Akshat-13-Soni/Leetcode-Questions/tree/main/0050-powx-n/) | Medium |
 | [0066-plus-one](https://github.com/Akshat-13-Soni/Leetcode-Questions/tree/main/0066-plus-one/) | Easy |
 | [0069-sqrtx](https://github.com/Akshat-13-Soni/Array/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/Akshat-13-Soni/Leetcode-Questions/tree/main/0070-climbing-stairs/) | Easy |
 | [0171-excel-sheet-column-number](https://github.com/Akshat-13-Soni/Leetcode-Questions/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0189-rotate-array](https://github.com/Akshat-13-Soni/Array/tree/master/0189-rotate-array) |
 | [0224-basic-calculator](https://github.com/Akshat-13-Soni/Leetcode-Questions/tree/main/0224-basic-calculator/) | Hard |
@@ -407,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Akshat-13-Soni/Leetcode-Questions/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/Akshat-13-Soni/Leetcode-Questions/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0053-maximum-subarray](https://github.com/Akshat-13-Soni/Array/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/Akshat-13-Soni/Leetcode-Questions/tree/main/0070-climbing-stairs/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Akshat-13-Soni/Array/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0233-number-of-digit-one](https://github.com/Akshat-13-Soni/Leetcode-Questions/tree/main/0233-number-of-digit-one/) | Hard |
 | [0264-ugly-number-ii](https://github.com/Akshat-13-Soni/Leetcode-Questions/tree/main/0264-ugly-number-ii/) | Medium |
@@ -626,4 +628,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1019-next-greater-node-in-linked-list](https://github.com/Akshat-13-Soni/Leetcode-Questions/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/Akshat-13-Soni/Leetcode-Questions/tree/main/0070-climbing-stairs/) | Easy |
 <!---LeetCode Topics End-->
